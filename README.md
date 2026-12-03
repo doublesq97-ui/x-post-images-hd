@@ -19,3 +19,4 @@
 ## 2026-12
 
 - [01 Refero 设计系统速查](2026-12/01%20Refero%20%E8%AE%BE%E8%AE%A1%E7%B3%BB%E7%BB%9F%E9%80%9F%E6%9F%A5/) · Vercel、Apple、Linear 等 11 套设计系统，11 张
+- [02 Refero Design Systems Cheat Sheet (EN)](2026-12/02%20Refero%20Design%20Systems%20Cheat%20Sheet%20%28EN%29/) · 英文版，Vercel、Apple、Linear 等 11 套设计系统，11 张
